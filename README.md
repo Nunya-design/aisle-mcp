@@ -1,5 +1,7 @@
 # Aisle MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nunya-design-aisle-mcp-2a767421/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nunya-design-aisle-mcp-2a767421)
+
 **[Aisle](https://aisle.wedding)** is a wedding marketplace for couples planning weddings anywhere in the world — with deep coverage of destination weddings across Italy, Mexico, Greece, Spain, and Hawaii. It brings venues, vetted vendors, guest websites, RSVP, and AI-assisted planning into one place.
 
 This repository documents Aisle's **Model Context Protocol (MCP) server** — a public endpoint that lets AI assistants like **ChatGPT** and **Claude** search Aisle's wedding data and help couples plan directly inside a conversation.
